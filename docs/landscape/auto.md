@@ -17,7 +17,7 @@ image: /images/pages/auto.png
 > **Disclosure:** Auto was founded by Sam Hatoum, who publishes SpecDriven. This profile is Sam’s assessment of a product in which he has a direct commercial interest. **Last reviewed: August 7, 2026.**
 
 ::: info Historical profile
-This assessment records the product reviewed on August 7, 2026. Auto's current direction is playbook automation: a playbook contains one brain of reusable functions and its workflows. Auto Runtime executes them, Auto Studio presents and manages them, and the user's agent is a separate client. See the [current product](https://on.auto) and [concepts](https://on.auto/docs/concepts/playbooks). The assessment below remains a historical record.
+This assessment records the product reviewed on August 7, 2026. Auto's current direction is playbook automation: a playbook contains one brain of reusable functions and its plays, which run those functions in order. Auto Runtime executes them, Auto Studio presents and manages them, and the user's agent is a separate client. See the [current product](https://on.auto) and [concepts](https://on.auto/docs/concepts/playbooks). The assessment below remains a historical record.
 :::
 
 ## What it is
